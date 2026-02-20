@@ -1,0 +1,21 @@
+CREATE EXTERNAL TABLE geography
+(
+ anonid INT,
+ eprofileclass INT,
+ fueltypes STRING,
+ acorn_category INT,
+ acorn_group STRING,
+ acorn_type INT,
+ nuts4 STRING,
+ lacode STRING,
+ nuts1 STRING,
+ gspgroup STRING,
+ ldz STRING,
+ gas_elec STRING,
+ gas_tout STRING
+)
+ROW FORMAT DELIMITED
+ FIELDS TERMINATED BY ','
+STORED AS TEXTFILE
+LOCATION '/user/hive/geography'
+TBLPROPERTIES ("skip.header.line.count" = "1");
